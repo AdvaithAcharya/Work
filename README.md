@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/AdvaithAcharya/Work/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AdvaithAcharya/Work/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/AdvaithAcharya/Work/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/AdvaithAcharya/Work/tree/master/0049-group-anagrams) |
 | [0118-pascals-triangle](https://github.com/AdvaithAcharya/Work/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AdvaithAcharya/Work/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/AdvaithAcharya/Work/tree/master/0136-single-number) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/AdvaithAcharya/Work/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/AdvaithAcharya/Work/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/AdvaithAcharya/Work/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AdvaithAcharya/Work/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/AdvaithAcharya/Work/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/AdvaithAcharya/Work/tree/master/0268-missing-number) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AdvaithAcharya/Work/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/AdvaithAcharya/Work/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/AdvaithAcharya/Work/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/AdvaithAcharya/Work/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/AdvaithAcharya/Work/tree/master/0151-reverse-words-in-a-string) |
@@ -102,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/AdvaithAcharya/Work/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AdvaithAcharya/Work/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/AdvaithAcharya/Work/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/AdvaithAcharya/Work/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/AdvaithAcharya/Work/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/AdvaithAcharya/Work/tree/master/0205-isomorphic-strings) |
