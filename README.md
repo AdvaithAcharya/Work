@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AdvaithAcharya/Work/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/AdvaithAcharya/Work/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/AdvaithAcharya/Work/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/AdvaithAcharya/Work/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/AdvaithAcharya/Work/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/AdvaithAcharya/Work/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/AdvaithAcharya/Work/tree/master/0242-valid-anagram) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/AdvaithAcharya/Work/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/AdvaithAcharya/Work/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/AdvaithAcharya/Work/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/AdvaithAcharya/Work/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/AdvaithAcharya/Work/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/AdvaithAcharya/Work/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/AdvaithAcharya/Work/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/AdvaithAcharya/Work/tree/master/0232-implement-queue-using-stacks) |
 ## Tree
@@ -253,4 +256,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/AdvaithAcharya/Work/tree/master/0070-climbing-stairs) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/AdvaithAcharya/Work/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
