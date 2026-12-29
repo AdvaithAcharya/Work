@@ -1,28 +1,26 @@
-import java.util.Stack;
+import java.util.*;
 class MyQueue {
-    private final Stack<Integer> input;
-    private final Stack<Integer> output;
-
-    public MyQueue() {
-        input = new Stack<>();
-        output = new Stack<>();
-    }
+    private final Deque<Integer> in = new ArrayDeque<>();
+    private final Deque<Integer> out = new ArrayDeque<>();
     public void push(int x) {
-        input.push(x);
+        in.push(x);
     }
     public int pop() {
-        peek();
-        return output.pop();
+        shiftIfNeeded();
+        return out.pop();
     }
     public int peek() {
-        if (output.isEmpty()) {
-            while (!input.isEmpty()) {
-                output.push(input.pop());
-            }
-        }
-        return output.peek();
+        shiftIfNeeded();
+        return out.peek();
     }
     public boolean empty() {
-        return input.isEmpty() && output.isEmpty();
+        return in.isEmpty() && out.isEmpty();
+    }
+    private void shiftIfNeeded() {
+        if (out.isEmpty()) {
+            while (!in.isEmpty()) {
+                out.push(in.pop());
+            }
+        }
     }
 }
