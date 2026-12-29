@@ -1,5 +1,4 @@
 import java.util.*;
-
 class MinStack {
     private final Deque<Integer> stack = new ArrayDeque<>();
     private final Deque<Integer> minStack = new ArrayDeque<>();
